@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "asOf": "2026-11-30T11:05:29.935204+00:00",
+  "asOf": "2026-12-01T01:12:28.410429+00:00",
   "scope": "Original public post URLs with publisher-corroborated provenance for 20 named leaders; 05 Aug 2026 onward. Existing CM and opposition recovered URLs unified, plus new discoveries.",
   "limitations": "Publisher references are NOT authenticated platform API captures. The linked publisher may be inaccessible or post may have been removed. Tags are preliminary until human approval. Zero Meta URLs means none independently retrieved, not zero posts exist.",
   "researchWindow": {
@@ -9,11 +9,35 @@
     "ongoing": true
   },
   "platformCounts": {
-    "X": 59,
+    "X": 60,
     "Facebook": 0,
     "Instagram": 0
   },
   "posts": [
+    {
+      "id": "FEED-5b6cb918028286d236",
+      "leader": "Vishnu Deo Sai",
+      "party": "BJP",
+      "platform": "X",
+      "date": "2026-11-30",
+      "dateSource": "X_id_derived_date",
+      "url": "https://x.com/vishnudsai/status/2127393561893294306",
+      "title": "IPS Ankit Sakni: बस्तर के अंकित सकनी को UPSC में बड़ी सफलता, बने आईपीएस अफसर, CM ने दी बधाई",
+      "primaryIssue": "Internal Security & Bastar",
+      "secondaryIssues": [
+        "Infrastructure & Development",
+        "Environment & Forests"
+      ],
+      "districts": [],
+      "publisherUrl": "https://bansalnews.com/chhattisgarh/bastar/bastar-first-ips-officer-ankit-sakni-upsc-success-bps-12854725",
+      "publisherName": "bansalnews.com",
+      "evidenceClass": "public_publisher_embedded_original_permalink",
+      "postVerification": "not_authenticated_from_platform_API",
+      "identityVerification": "index_referenced_account_handle_match",
+      "issueVerification": "publisher_context_preliminary",
+      "reviewStatus": "needs_human_review",
+      "apiVerified": false
+    },
     {
       "id": "FEED-8ac73737cbb63411d0",
       "leader": "Vishnu Deo Sai",
