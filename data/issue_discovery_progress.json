@@ -1,9 +1,9 @@
 {
-  "last_checked_utc": "2026-12-01T18:40:09.047255+00:00",
-  "cursor": 48,
+  "last_checked_utc": "2026-12-02T10:14:02.623608+00:00",
+  "cursor": 80,
   "pairs_total": 200,
   "pairs_checked": 32,
-  "publisher_feed_cursor": 3,
+  "publisher_feed_cursor": 0,
   "result": {
     "search_queries": 32,
     "rss_articles": 0,
