@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "asOf": "2026-12-04T20:23:00.819661+00:00",
+  "asOf": "2026-12-05T10:13:15.897439+00:00",
   "scope": "Original public post URLs with publisher-corroborated provenance for 20 named leaders; 05 Aug 2026 onward. Existing CM and opposition recovered URLs unified, plus new discoveries.",
   "limitations": "Publisher references are NOT authenticated platform API captures. The linked publisher may be inaccessible or post may have been removed. Tags are preliminary until human approval. Zero Meta URLs means none independently retrieved, not zero posts exist.",
   "researchWindow": {
@@ -9,11 +9,53 @@
     "ongoing": true
   },
   "platformCounts": {
-    "X": 64,
+    "X": 66,
     "Facebook": 0,
     "Instagram": 0
   },
   "posts": [
+    {
+      "id": "FEED-30bee5abbe4d5e5608",
+      "leader": "Vishnu Deo Sai",
+      "party": "BJP",
+      "platform": "X",
+      "date": "2026-12-04",
+      "dateSource": "X_id_derived_date",
+      "url": "https://x.com/vishnudsai/status/2128810876438524132",
+      "title": "बस्तर को देश का सबसे विकसित जनजातीय संभाग बनाना हमारा लक्ष्य : मुख्यमंत्री विष्णु देव साय",
+      "primaryIssue": "Unclassified",
+      "secondaryIssues": [],
+      "districts": [],
+      "publisherUrl": "https://bharatnewsservice.com/4702/",
+      "publisherName": "bharatnewsservice.com",
+      "evidenceClass": "public_publisher_embedded_original_permalink",
+      "postVerification": "not_authenticated_from_platform_API",
+      "identityVerification": "index_referenced_account_handle_match",
+      "issueVerification": "publisher_context_preliminary",
+      "reviewStatus": "needs_human_review",
+      "apiVerified": false
+    },
+    {
+      "id": "FEED-503f3d1fa4fa10062e",
+      "leader": "Vishnu Deo Sai",
+      "party": "BJP",
+      "platform": "X",
+      "date": "2026-12-04",
+      "dateSource": "X_id_derived_date",
+      "url": "https://x.com/vishnudsai/status/2128755903478558949",
+      "title": "मुख्यमंत्री विष्णु देव साय ने माँ दंतेश्वरी के दरबार में टेका माथा, लिया आशीर्वाद : प्रदेशवासियों की सुख-समृद्धि, खुशहाली और मंगलमय जीवन की कामना की",
+      "primaryIssue": "Environment & Forests",
+      "secondaryIssues": [],
+      "districts": [],
+      "publisherUrl": "https://bharatnewsservice.com/4697/",
+      "publisherName": "bharatnewsservice.com",
+      "evidenceClass": "public_publisher_embedded_original_permalink",
+      "postVerification": "not_authenticated_from_platform_API",
+      "identityVerification": "index_referenced_account_handle_match",
+      "issueVerification": "publisher_context_preliminary",
+      "reviewStatus": "needs_human_review",
+      "apiVerified": false
+    },
     {
       "id": "FEED-830988587ac439bed4",
       "leader": "Vishnu Deo Sai",
