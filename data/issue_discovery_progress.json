@@ -1,13 +1,13 @@
 {
-  "last_checked_utc": "2026-12-16T13:11:27.618177+00:00",
-  "cursor": 144,
+  "last_checked_utc": "2026-12-16T20:49:22.832483+00:00",
+  "cursor": 176,
   "pairs_total": 200,
   "pairs_checked": 32,
-  "publisher_feed_cursor": 3,
+  "publisher_feed_cursor": 0,
   "result": {
     "search_queries": 32,
     "rss_articles": 0,
-    "publisher_pages_read": 18,
+    "publisher_pages_read": 9,
     "original_post_urls_added": 0,
     "unconfirmed_attributions": 0,
     "publisher_pages_unavailable": 0,
