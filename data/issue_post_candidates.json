@@ -1,6 +1,16 @@
 {
-  "last_checked_utc": "2026-12-18T17:26:28.086307+00:00",
+  "last_checked_utc": "2026-12-19T07:28:17.700850+00:00",
   "status": "unverified_public_discovery_leads",
   "limitations": "A publisher reference without a confirmed original author is not a verified leader post.",
-  "leads": []
+  "leads": [
+    {
+      "leader": "Bhupesh Baghel",
+      "suggested_issue": "Governance",
+      "publisher_title": "छत्तीसगढ़ विधानसभा में बवाल पर भूपेश बघेल का सवाल, 'SP-ADG को हटाया ...",
+      "source_url": "https://www.abplive.com/states/chhattisgarh/bhupesh-baghel-congress-reaction-on-chhattisgarh-vidhan-sabha-ruckus-targets-bjp-govt-3227842",
+      "post_url": null,
+      "publisher_date": "2026-12-16",
+      "status": "no_original_permalink_in_public_article"
+    }
+  ]
 }
