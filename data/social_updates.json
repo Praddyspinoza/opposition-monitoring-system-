@@ -1,10 +1,12 @@
 {
   "schema_version": "1.0",
-  "last_checked_utc": "2026-12-23T18:00:24.525711+00:00",
-  "collection_status": "complete_rss_discovery_run",
+  "last_checked_utc": "2026-12-24T07:40:40.648680+00:00",
+  "collection_status": "partial",
   "queries_attempted": 10,
-  "requests_succeeded": 10,
-  "issues": [],
+  "requests_succeeded": 9,
+  "issues": [
+    "Devendra Yadav: HTTPError"
+  ],
   "limitations": "Google News publisher discovery only. It does not authenticate individual X, Facebook, or Instagram posts. RSS links may redirect to publisher.",
   "leads": [
     {
