@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-26T08:10:58.614883+00:00",
+  "last_checked_utc": "2026-12-26T17:23:18.987302+00:00",
   "status": "unverified_public_discovery_leads",
   "limitations": "A publisher reference without a confirmed original author is not a verified leader post.",
   "leads": [
@@ -10,6 +10,15 @@
       "source_url": "https://www.abplive.com/states/chhattisgarh/bhupesh-baghel-congress-reaction-on-chhattisgarh-vidhan-sabha-ruckus-targets-bjp-govt-3227842",
       "post_url": null,
       "publisher_date": "2026-12-16",
+      "status": "no_original_permalink_in_public_article"
+    },
+    {
+      "leader": "Vishnu Deo Sai",
+      "suggested_issue": "Minerals",
+      "publisher_title": "विधानसभा हिंसा में कांग्रेस का हाथ, छत्तीसगढ़ के CM बोले- पड़ोसी ...",
+      "source_url": "https://www.livehindustan.com/chhattisgarh/chhattisgarh-cm-sai-says-congress-behind-assembly-violence-201797568278983.html",
+      "post_url": null,
+      "publisher_date": "2026-12-18",
       "status": "no_original_permalink_in_public_article"
     }
   ]
