@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "asOf": "2026-12-25T18:23:06.879622+00:00",
+  "asOf": "2026-12-26T08:10:58.614883+00:00",
   "scope": "Original public post URLs with publisher-corroborated provenance for 20 named leaders; 05 Aug 2026 onward. Existing CM and opposition recovered URLs unified, plus new discoveries.",
   "limitations": "Publisher references are NOT authenticated platform API captures. The linked publisher may be inaccessible or post may have been removed. Tags are preliminary until human approval. Zero Meta URLs means none independently retrieved, not zero posts exist.",
   "researchWindow": {
@@ -9,11 +9,34 @@
     "ongoing": true
   },
   "platformCounts": {
-    "X": 84,
+    "X": 85,
     "Facebook": 0,
     "Instagram": 0
   },
   "posts": [
+    {
+      "id": "FEED-e88309801072c4bcc2",
+      "leader": "Vishnu Deo Sai",
+      "party": "BJP",
+      "platform": "X",
+      "date": "2026-12-25",
+      "dateSource": "X_id_derived_date",
+      "url": "https://x.com/vishnudsai/status/2136424595175710910",
+      "title": "अटल जी के सपनों का विकसित छत्तीसगढ़ बनाने के लिए सुशासन और विकास के मार्ग पर निरंतर आगे बढ़ रही हमारी सरकार : मुख्यमंत्री विष्णु देव साय",
+      "primaryIssue": "Governance",
+      "secondaryIssues": [
+        "Infrastructure & Development"
+      ],
+      "districts": [],
+      "publisherUrl": "https://bharatnewsservice.com/4984/",
+      "publisherName": "bharatnewsservice.com",
+      "evidenceClass": "public_publisher_embedded_original_permalink",
+      "postVerification": "not_authenticated_from_platform_API",
+      "identityVerification": "index_referenced_account_handle_match",
+      "issueVerification": "publisher_context_preliminary",
+      "reviewStatus": "needs_human_review",
+      "apiVerified": false
+    },
     {
       "id": "FEED-dd6f9b4a6fd2f0796d",
       "leader": "Vishnu Deo Sai",
