@@ -1,10 +1,12 @@
 {
   "schema_version": "1.0",
-  "last_checked_utc": "2026-12-29T18:58:02.500996+00:00",
-  "collection_status": "complete_rss_discovery_run",
+  "last_checked_utc": "2026-12-30T08:15:39.524280+00:00",
+  "collection_status": "partial",
   "queries_attempted": 10,
-  "requests_succeeded": 10,
-  "issues": [],
+  "requests_succeeded": 9,
+  "issues": [
+    "Mohan Markam: HTTPError"
+  ],
   "limitations": "Google News publisher discovery only. It does not authenticate individual X, Facebook, or Instagram posts. RSS links may redirect to publisher.",
   "leads": [
     {
